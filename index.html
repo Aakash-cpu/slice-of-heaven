@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Slice of Heaven - Delicious pizza delivery straight to your door. Order your favorite pizzas online!">
+    <title>Slice of Heaven | Pizza Delivery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-icon">🍕</span>
+                <span class="logo-text">Slice of <span class="highlight">Heaven</span></span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#bestsellers" class="nav__link">Menu</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#how-it-works" class="nav__link">How It Works</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#footer" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <button class="nav__close" id="nav-close">
+                    <span>✕</span>
+                </button>
+            </div>
+            
+            <div class="nav__actions">
+                <a href="#bestsellers" class="btn btn--primary btn--nav">Order Now</a>
+                <button class="nav__toggle" id="nav-toggle">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <span class="hero__badge">🔥 Hot & Fresh</span>
+                <h1 class="hero__title">
+                    The Best Pizza <br>
+                    <span class="gradient-text">Delivered to You</span>
+                </h1>
+                <p class="hero__description">
+                    Handcrafted with love using the finest ingredients. 
+                    Experience pizza perfection delivered straight to your doorstep.
+                </p>
+                <div class="hero__buttons">
+                    <a href="#bestsellers" class="btn btn--primary btn--large">
+                        <span>Order Now</span>
+                        <span class="btn__icon">→</span>
+                    </a>
+                    <a href="#how-it-works" class="btn btn--outline btn--large">
+                        <span>Learn More</span>
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__number">15k+</span>
+                        <span class="stat__label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">30min</span>
+                        <span class="stat__label">Fast Delivery</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">4.9★</span>
+                        <span class="stat__label">Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <div class="hero__pizza-wrapper">
+                    <div class="floating-badge badge--top">Fresh Ingredients</div>
+                    <div class="floating-badge badge--bottom">Made with ❤️</div>
+                    <div class="hero__glow"></div>
+                    <img src="pizza-pepperoni.png" alt="Delicious pepperoni pizza" class="hero__pizza">
+                </div>
+            </div>
+        </div>
+        <div class="hero__wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="var(--bg-cream)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="bestsellers" id="bestsellers">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">⭐ Customer Favorites</span>
+                <h2 class="section__title">Our Best Sellers</h2>
+                <p class="section__description">
+                    Discover the pizzas our customers can't stop ordering. 
+                    Made fresh daily with premium ingredients.
+                </p>
+            </div>
+            
+            <div class="pizza-cards">
+                <!-- Pizza Card 1 -->
+                <article class="pizza-card">
+                    <div class="pizza-card__badge">🏆 #1 Seller</div>
+                    <div class="pizza-card__image">
+                        <img src="pizza-pepperoni.png" alt="Classic Pepperoni Pizza">
+                    </div>
+                    <div class="pizza-card__content">
+                        <h3 class="pizza-card__title">Classic Pepperoni</h3>
+                        <p class="pizza-card__description">
+                            Loaded with premium pepperoni, melted mozzarella, and our signature tomato sauce.
+                        </p>
+                        <div class="pizza-card__footer">
+                            <div class="pizza-card__price">
+                                <span class="price__currency">$</span>
+                                <span class="price__amount">14</span>
+                                <span class="price__cents">.99</span>
+                            </div>
+                            <button class="btn btn--primary btn--card">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pizza Card 2 -->
+                <article class="pizza-card">
+                    <div class="pizza-card__badge pizza-card__badge--green">🌿 Veggie</div>
+                    <div class="pizza-card__image">
+                        <img src="pizza-margherita.png" alt="Fresh Margherita Pizza">
+                    </div>
+                    <div class="pizza-card__content">
+                        <h3 class="pizza-card__title">Fresh Margherita</h3>
+                        <p class="pizza-card__description">
+                            Fresh basil, vine-ripened tomatoes, creamy mozzarella on a perfect thin crust.
+                        </p>
+                        <div class="pizza-card__footer">
+                            <div class="pizza-card__price">
+                                <span class="price__currency">$</span>
+                                <span class="price__amount">12</span>
+                                <span class="price__cents">.99</span>
+                            </div>
+                            <button class="btn btn--primary btn--card">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pizza Card 3 -->
+                <article class="pizza-card">
+                    <div class="pizza-card__badge pizza-card__badge--orange">🔥 Spicy</div>
+                    <div class="pizza-card__image">
+                        <img src="pizza-bbq-chicken.png" alt="BBQ Chicken Pizza">
+                    </div>
+                    <div class="pizza-card__content">
+                        <h3 class="pizza-card__title">BBQ Chicken</h3>
+                        <p class="pizza-card__description">
+                            Grilled chicken, tangy BBQ sauce, red onions, and cilantro. A flavor explosion!
+                        </p>
+                        <div class="pizza-card__footer">
+                            <div class="pizza-card__price">
+                                <span class="price__currency">$</span>
+                                <span class="price__amount">15</span>
+                                <span class="price__cents">.99</span>
+                            </div>
+                            <button class="btn btn--primary btn--card">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="bestsellers__cta">
+                <a href="#" class="btn btn--outline btn--large">View Full Menu →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">🚀 Simple & Fast</span>
+                <h2 class="section__title">How It Works</h2>
+                <p class="section__description">
+                    Getting your favorite pizza is easier than ever. 
+                    Just three simple steps!
+                </p>
+            </div>
+            
+            <div class="steps">
+                <!-- Step 1 -->
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <div class="step__icon">
+                        <span>📱</span>
+                    </div>
+                    <h3 class="step__title">Choose Your Pizza</h3>
+                    <p class="step__description">
+                        Browse our menu and select from our wide variety of handcrafted pizzas. Customize toppings to your heart's content!
+                    </p>
+                </div>
+                
+                <div class="step__connector">
+                    <svg viewBox="0 0 100 20" class="connector-line">
+                        <path d="M0 10 Q50 0 100 10" stroke="var(--primary)" stroke-width="3" fill="none" stroke-dasharray="8 4"/>
+                    </svg>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <div class="step__icon">
+                        <span>💳</span>
+                    </div>
+                    <h3 class="step__title">Place Your Order</h3>
+                    <p class="step__description">
+                        Securely checkout with your preferred payment method. We accept all major cards and digital wallets.
+                    </p>
+                </div>
+                
+                <div class="step__connector">
+                    <svg viewBox="0 0 100 20" class="connector-line">
+                        <path d="M0 10 Q50 20 100 10" stroke="var(--secondary)" stroke-width="3" fill="none" stroke-dasharray="8 4"/>
+                    </svg>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <div class="step__icon">
+                        <span>🍕</span>
+                    </div>
+                    <h3 class="step__title">Enjoy Your Pizza</h3>
+                    <p class="step__description">
+                        Sit back and relax! Our delivery team will bring hot, fresh pizza right to your doorstep in 30 minutes or less.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="how-it-works__cta">
+                <a href="#bestsellers" class="btn btn--primary btn--large">
+                    <span>Start Your Order</span>
+                    <span class="btn__icon">🍕</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer__wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L60 15C120 30 240 60 360 75C480 90 600 90 720 82.5C840 75 960 60 1080 52.5C1200 45 1320 45 1380 45L1440 45V0H1380C1320 0 1200 0 1080 0C960 0 840 0 720 0C600 0 480 0 360 0C240 0 120 0 60 0H0Z" fill="var(--bg-cream)"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <span class="logo-icon">🍕</span>
+                        <span class="logo-text">Slice of <span class="highlight">Heaven</span></span>
+                    </a>
+                    <p class="footer__tagline">
+                        Bringing happiness one slice at a time. 
+                        Fresh ingredients, fast delivery, unforgettable taste.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__heading">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#bestsellers">Menu</a></li>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#">About Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__heading">Support</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__heading">Contact Us</h4>
+                        <ul class="footer__list footer__contact">
+                            <li>
+                                <span>📍</span>
+                                <span>123 Pizza Street, Foodie City</span>
+                            </li>
+                            <li>
+                                <span>📞</span>
+                                <span>+1 (555) 123-4567</span>
+                            </li>
+                            <li>
+                                <span>✉️</span>
+                                <span>hello@sliceofheaven.com</span>
+                            </li>
+                            <li>
+                                <span>🕐</span>
+                                <span>Open: 11AM - 11PM Daily</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2026 Slice of Heaven. All rights reserved. Made with ❤️ and 🍕</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
